@@ -1,0 +1,2 @@
+create new file ---> notepad yourfilename.extension.
+create new file with content ---> echo "Your text here" > yourfilename.extension.
